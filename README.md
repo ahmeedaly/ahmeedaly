@@ -43,12 +43,6 @@ I build reliable, secure, and developer-friendly cloud platforms. My work spans 
 ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square&logoColor=white)
 ![RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA-EE0000?style=flat-square&logo=redhat&logoColor=white)
 
-## Featured Projects
-
-- **[work_scripts](https://github.com/ahmeedaly/work_scripts)** — Automation scripts for cloud operations, Kubernetes, CI/CD, and platform maintenance
-- **[ansible-101](https://github.com/ahmeedaly/ansible-101)** — Ansible playbooks for configuration management and provisioning
-- **[mynodeapp-cicd-project](https://github.com/ahmeedaly/mynodeapp-cicd-project)** — Node.js application with a containerized CI/CD pipeline
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-alyy)
