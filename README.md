@@ -39,6 +39,7 @@ I build reliable, secure, and developer-friendly cloud platforms. My work spans 
 ## Certifications
 
 ![CKA](https://img.shields.io/badge/CKA-Certified%20Kubernetes%20Administrator-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![CKS](https://img.shields.io/badge/CKS-Certified%20Kubernetes%20Security%20Specialist-1B6E5F?style=flat-square&logo=kubernetes&logoColor=white)
 ![AWS SysOps](https://img.shields.io/badge/AWS-Certified%20SysOps%20Administrator-FF9900?style=flat-square&logoColor=white)
 ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square&logoColor=white)
 ![RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA-EE0000?style=flat-square&logo=redhat&logoColor=white)
